@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="300" viewBox="0 0 820 300" fill="none">
+  <style>
+    .win { fill: #0d1117; stroke: #30363d; }
+    .bar { fill: #161b22; }
+    .t { font: 15px 'Fira Code', 'Courier New', monospace; fill: #c9d1d9; }
+    .p { fill: #ADFF2F; }
+    .k { fill: #79c0ff; }
+    .s { fill: #a5d6ff; }
+    .dim { fill: #8b949e; }
+    .line { opacity: 0; animation: show .01s forwards; }
+    .type { clip-path: inset(0 100% 0 0); animation: type 1.2s steps(30, end) forwards; }
+    .cursor { animation: blink 1s step-end infinite; }
+    @keyframes show { to { opacity: 1; } }
+    @keyframes type { to { clip-path: inset(0 0 0 0); } }
+    @keyframes blink { 50% { opacity: 0; } }
+    .d1 { animation-delay: .3s; } .d2 { animation-delay: 1.6s; } .d3 { animation-delay: 1.9s; }
+    .d4 { animation-delay: 2.2s; } .d5 { animation-delay: 2.5s; } .d6 { animation-delay: 2.8s; }
+    .d7 { animation-delay: 3.1s; } .d8 { animation-delay: 3.4s; } .d9 { animation-delay: 3.7s; }
+  </style>
+
+  <rect class="win" x="1" y="1" width="818" height="298" rx="10"/>
+  <path class="bar" d="M11 1h798a10 10 0 0 1 10 10v25H1V11A10 10 0 0 1 11 1z"/>
+  <circle cx="24" cy="18" r="6" fill="#ff5f56"/>
+  <circle cx="44" cy="18" r="6" fill="#ffbd2e"/>
+  <circle cx="64" cy="18" r="6" fill="#27c93f"/>
+  <text class="t dim" x="410" y="23" text-anchor="middle" font-size="13">andrew@cairo: ~</text>
+
+  <text class="t p" x="24" y="68">❯</text>
+  <text class="t type d1" x="44" y="68">cat andrew.ts</text>
+
+  <g class="t">
+    <text class="line d2" x="24" y="100"><tspan class="k">const</tspan> andrew = {</text>
+    <text class="line d3" x="48" y="126">role:       <tspan class="s">"Software Engineer @ ShipBlu"</tspan>,</text>
+    <text class="line d4" x="48" y="152">experience: <tspan class="s">"3+ years · 10+ projects"</tspan>,</text>
+    <text class="line d5" x="48" y="178">frontend:   [<tspan class="s">"React"</tspan>, <tspan class="s">"Vue"</tspan>, <tspan class="s">"Next.js"</tspan>, <tspan class="s">"TypeScript"</tspan>],</text>
+    <text class="line d6" x="48" y="204">mobile:     [<tspan class="s">"React Native"</tspan>, <tspan class="s">"Expo"</tspan>],</text>
+    <text class="line d7" x="48" y="230">backend:    [<tspan class="s">"Node.js"</tspan>, <tspan class="s">"PostgreSQL"</tspan>, <tspan class="s">"TypeORM"</tspan>, <tspan class="s">"oRPC"</tspan>],</text>
+    <text class="line d8" x="24" y="256">};</text>
+    <text class="line d9" x="24" y="284"><tspan class="p">❯</tspan> <tspan class="cursor p">█</tspan></text>
+  </g>
+</svg>
